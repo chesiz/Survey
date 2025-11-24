@@ -1,0 +1,66 @@
+body {
+  background-color: #1b0a3a;
+  color: #f0eaff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 2em;
+}
+
+h1, p {
+  margin: 0.5em 0;
+}
+
+form#survey-form {
+  background-color: #3a0a66;
+  padding: 2em;
+  margin: 2em auto;
+  width: 60%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+label {
+  display: block;
+  margin-top: 1em;
+}
+
+input, select, textarea, button {
+  width: 100%;
+  padding: 0.5em;
+  margin-top: 0.5em;
+  border-radius: 5px;
+  border: 1px solid #5a0aa0;
+  box-sizing: border-box;
+}
+
+input, textarea {
+  background-color: #4a1abf;
+  color: #fff;
+}
+
+select {
+  background-color: #fff;
+  color: #000;
+}
+
+button#submit {
+  background-color: #4a1abf;
+  color: #fff;
+  font-size: 1.1rem;
+  height: 2em;
+  margin: 1.5em auto 0 auto;
+  cursor: pointer;
+  border: 1px solid #5a0aa0;
+}
+
+fieldset {
+  border: none;
+  margin: 1em 0;
+}
+
+fieldset label {
+  display: inline-block;
+  margin-right: 1em;
+}

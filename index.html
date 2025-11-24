@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Survey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1 id="title">Quick Survey</h1>
+  <p id="description">Share your feedback with us!</p>
+
+  <form id="survey-form">
+    <label id="name-label" for="name">Name:</label>
+    <input id="name" type="text" placeholder="Your name" required>
+
+    <label id="email-label" for="email">Email:</label>
+    <input id="email" type="email" placeholder="you@example.com" required>
+
+    <label for="dropdown">How often do you code?</label>
+    <select id="dropdown" required>
+      <option value="">Select one</option>
+      <option value="daily">Daily</option>
+      <option value="weekly">Weekly</option>
+      <option value="rarely">Rarely</option>
+    </select>
+
+    <fieldset>
+      <legend>Do you enjoy learning new technologies?</legend>
+      <label><input type="radio" name="enjoy" value="yes" required> Yes</label>
+      <label><input type="radio" name="enjoy" value="no"> No</label>
+    </fieldset>
+
+    <label for="comments">Comments:</label>
+    <textarea id="comments" placeholder="Your thoughts..." rows="3"></textarea>
+
+    <button type="submit" id="submit">Submit</button>
+  </form>
+
+</body>
+</html>
